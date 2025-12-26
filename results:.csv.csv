@@ -1,0 +1,5 @@
+model,rmse_mean
+Linear,0.7702
+LASSO,0.7677
+GAM,0.7608
+Random Forest,0.7644
